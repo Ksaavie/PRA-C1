@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curio Introductiedag</title>
+    <link rel="stylesheet" href="Style.css">
+    <script>
+        // Simpele zoom functionaliteit
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('.zoomable').forEach(function(img) {
+                img.addEventListener('click', function() {
+                    const overlay = document.createElement('div');
+                    overlay.className = 'img-overlay';
+                    overlay.innerHTML = '<img src="' + img.src + '" alt="' + img.alt + '" class="zoom-img">';
+                    overlay.onclick = () => overlay.remove();
+                    document.body.appendChild(overlay);
+                });
+            });
+        });
+    </script>
+</head>
+<body>
+    <header>
+        <img src="img/curio-13-midden-blauw-logo-rgb.png" alt="Curio Logo" class="logo">
+        <h1>Introductiedag Curio</h1>
+    </header>
+    <main>
+        <section class="intro">
+            <h2>Welkom bij Curio!</h2>
+            <p>Op deze pagina vind je alle informatie over de introductiedag.</p>
+            <div class="img-row">
+                <img src="img/Sanne Bas - Curio - Terheijdenseweg 350-1.jpg" alt="Locatie Curio" class="intro-img small-img zoomable">
+            </div>
+        </section>
+        <section class="programma">
+            <h2>Programma</h2>
+            <div class="img-row">
+                <img src="img/Opleidingsoverzicht3.png" alt="Opleidingsoverzicht" class="programma-img small-img zoomable">
+                <img src="img/Rooster eerste leerjaar.png" alt="Rooster eerste leerjaar" class="rooster-img small-img zoomable">
+            </div>
+        </section>
+        <section class="Opleiding">
+            <h2>Opleiding</h2>
+            <p>De opleiding Software Developer is gericht op het ontwikkelen van softwaretoepassingen. Je leert programmeren, werken met databases en het ontwikkelen van webapplicaties.</p>
+            <p> Je hebt verschillende vakken om elk aspect van softwareontwikkeling te leren.</p>
+            </div>
+        </section>
+        <section class="vakken">
+            <h2>Vakken</h2>
+            <div class="vakken-grid">
+                <div class="vak">
+                    <h3>Mentoruur</h3>
+                    <p>Groepsmoment met je mentor.</p>
+                </div>
+                <div class="vak">
+                    <h3>Mentorgesprek</h3>
+                    <p>Individueel gesprek met je mentor.</p>
+                </div>
+                <div class="vak">
+                    <h3>Praktijk</h3>
+                    <p>Grote opdrachten en projecten.</p>
+                </div>
+                <div class="vak">
+                    <h3>PRO</h3>
+                    <p>Dingen zoals wireframes maken.</p>
+                </div>
+                <div class="vak">
+                    <h3>Engels & Nederlands</h3>
+                    <p>Taalvakken.</p>
+                </div>
+                <div class="vak">
+                    <h3>Codelab</h3>
+                    <p>Huiswerk en programmeeropdrachten.</p>
+                </div>
+                <div class="vak">
+                    <h3>Web</h3>
+                    <p>Websites leren bouwen.</p>
+                </div>
+                <div class="vak">
+                    <h3>Native</h3>
+                    <p>Meer backend en native development.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <img src="img/curio-01-zwart-logo-rgb.png" alt="Curio Zwart Logo" class="footer-logo">
+        <p>&copy; 2025 Curio | Terheijdenseweg 350, Breda</p>
+    </footer>
+</body>
+</html>

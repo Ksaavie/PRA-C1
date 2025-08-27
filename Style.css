@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f6f6f6;
+    color: #222;
+}
+
+header {
+    background: #ffffff;
+    color: #222;
+    padding: 20px 0;
+    text-align: center;
+    border-bottom: 4px solid #004fff;
+}
+
+.logo {
+    height: 40px;
+    margin-bottom: 10px;
+}
+
+main {
+    padding: 30px 10vw;
+}
+
+.img-row {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+.small-img {
+    max-width: 320px;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+
+.intro-img, .programma-img, .rooster-img {
+    margin: 0;
+}
+
+section {
+    margin-bottom: 32px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    border-color: #004fff;
+    border-width: 2px;
+    border-style: solid;
+}
+
+.vakken-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 18px;
+    margin-top: 18px;
+}
+
+.vak {
+    background: #f9f9f9;
+    border: 1px solid #e3e3e3;
+    border-radius: 6px;
+    padding: 16px;
+    text-align: center;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.03);
+}
+
+.vak h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+    fonts-size: 1.1em;
+    color: #000000;
+}
+
+footer {
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+.footer-logo {
+    height: 40px;
+    margin-bottom: 10px;
+}
